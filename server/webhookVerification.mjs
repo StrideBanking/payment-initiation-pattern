@@ -1,7 +1,7 @@
 import crypto from "node:crypto";
 
 /**
- * Verifies a JWS/JWT webhook signature header (`openbanking-signature` / `plaid-verification`)
+ * Verifies a JWS/JWT webhook signature header (`stridebanking-signature` / `openbanking-signature`)
  * against the JWK returned by `GET /v1/webhooks/verification-key`.
  */
 export function verifyWebhookSignature(rawBody, signatureHeader, jwk) {

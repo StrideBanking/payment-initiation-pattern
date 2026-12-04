@@ -206,7 +206,7 @@ const server = http.createServer(async (req, res) => {
     if (req.method === "POST" && route === "/api/webhooks") {
       const rawBody = await readRawBody(req);
       const payload = rawBody ? JSON.parse(rawBody) : {};
-      const sigHeader = req.headers["openbanking-signature"] || req.headers["plaid-verification"];
+      const sigHeader = req.headers["stridebanking-signature"] || req.headers["openbanking-signature"];
       const jwk = await getWebhookJwk();
       const verification = verifyWebhookSignature(rawBody, typeof sigHeader === "string" ? sigHeader : "", jwk);
 

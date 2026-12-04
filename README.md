@@ -1,6 +1,6 @@
 # StrideBanking — Payment Initiation Pattern App
 
-Full-stack **Payment Initiation (PISP)** reference application inspired by `plaid/payment-initiation-pattern-app` and powered by StrideBanking (`/v1/`).
+Full-stack **Payment Initiation (PISP)** reference application powered by **StrideBanking** (`/v1/`).
 
 ## Architecture
 - **`client/`**: React + TypeScript + Vite + Tailwind CSS v4 + `@stridebanking/react` (port `3004`)
